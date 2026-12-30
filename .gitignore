@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+.env
+.env.*
+!.env.example
+.vercel/
+acim.sqlite3*
+acim-pre-rebuild.sqlite3.bak
+migration/legacy-export.json
+__pycache__/
+*.py[cod]

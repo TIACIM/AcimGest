@@ -1,0 +1,1 @@
+ALTER TABLE "file_assets" ADD COLUMN "filename" text NOT NULL;
